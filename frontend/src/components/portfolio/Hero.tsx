@@ -48,22 +48,6 @@ export function Hero() {
   return (
     <section id="top" className="relative pt-36 pb-24 px-6 overflow-hidden">
 
-      {/* Animated blobs */}
-      <motion.div
-        aria-hidden
-        className="pointer-events-none absolute -top-32 -left-20 size-[480px] rounded-full blur-3xl opacity-40"
-        style={{ background: "radial-gradient(circle, var(--primary), transparent 60%)" }}
-        animate={{ x: [0, 60, -20, 0], y: [0, 40, -30, 0] }}
-        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        aria-hidden
-        className="pointer-events-none absolute top-40 -right-24 size-[420px] rounded-full blur-3xl opacity-40"
-        style={{ background: "radial-gradient(circle, var(--accent), transparent 60%)" }}
-        animate={{ x: [0, -50, 20, 0], y: [0, -30, 40, 0] }}
-        transition={{ duration: 22, repeat: Infinity, ease: "easeInOut" }}
-      />
-
       <div className="relative mx-auto max-w-6xl">
         
 
@@ -114,7 +98,7 @@ export function Hero() {
               transition={{ delay: 0.9, duration: 0.6 }}
               className="mt-10 flex flex-wrap items-center gap-4"
             >
-              <a href="#projects" className="group inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 font-medium glow-primary hover:opacity-90 transition">
+              <a href="#projects" className="group inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 font-medium hover:opacity-90 transition">
                 View my work
                 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
               </a>
@@ -137,13 +121,7 @@ export function Hero() {
             className="flex-shrink-0"
           >
             <div className="relative">
-              {/* Animated ring around the image */}
-              <motion.div
-                className="absolute -inset-4 rounded-full bg-gradient-to-r from-primary to-accent opacity-70 blur-xl"
-                animate={{ rotate: 360 }}
-                transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-              />
-              <div className="relative size-80 sm:size-96 md:size-[450px] rounded-full overflow-hidden border-4 border-background shadow-2xl">
+              <div className="relative size-80 sm:size-96 md:size-[450px] rounded-full overflow-hidden border-4 border-primary">
                 <img
                   src={profilePic}
                   alt={siteConfig.name}

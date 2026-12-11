@@ -99,7 +99,7 @@ export function Contact() {
           <button
             type="submit"
             disabled={status === "loading"}
-            className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 font-medium glow-primary hover:opacity-90 transition disabled:opacity-60 disabled:cursor-not-allowed"
+            className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 font-medium hover:opacity-90 transition disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {status === "loading" ? (
               <>

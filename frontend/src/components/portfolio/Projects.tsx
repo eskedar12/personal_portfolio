@@ -48,7 +48,7 @@ type Project = (typeof projects)[number];
 
 function ProjectCard({ p }: { p: Project }) {
   return (
-    <article className="group glass rounded-2xl overflow-hidden w-[340px] md:w-[420px] shrink-0 mx-3 hover:glow-primary transition-all flex flex-col">
+    <article className="group glass rounded-2xl overflow-hidden w-[340px] md:w-[420px] shrink-0 mx-3 transition-all flex flex-col">
       <div className="relative overflow-hidden aspect-[16/10] bg-surface">
         <img
           src={p.image}
