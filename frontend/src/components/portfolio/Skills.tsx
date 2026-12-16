@@ -18,7 +18,7 @@ import { TbApi } from "react-icons/tb";
 const skillGroups = [
   {
     title: "Frontend",
-    description: "Responsive interfaces, state management, and type-safe UI components.",
+    subtitle: "Interfaces & client state",
     items: [
       { name: "React", Icon: SiReact },
       { name: "TypeScript", Icon: SiTypescript },
@@ -27,8 +27,8 @@ const skillGroups = [
     ],
   },
   {
-    title: "Backend & Databases",
-    description: "REST API design, relational schemas, and document data modeling.",
+    title: "Backend & Data",
+    subtitle: "APIs & database modeling",
     items: [
       { name: "Node.js", Icon: SiNodedotjs },
       { name: "Express", Icon: SiExpress },
@@ -39,7 +39,7 @@ const skillGroups = [
   },
   {
     title: "Auth, Real-Time & Tools",
-    description: "Authentication, WebSocket communication, containers, and workflow.",
+    subtitle: "Security, sockets & workflow",
     items: [
       { name: "Socket.io", Icon: SiSocketdotio },
       { name: "JWT", Icon: SiJsonwebtokens },
@@ -54,7 +54,7 @@ export function Skills() {
   return (
     <section id="skills" className="border-b border-border px-6 py-20">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12">
+        <div className="mb-10">
           <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-3">
             Tech stack
           </p>
@@ -63,28 +63,30 @@ export function Skills() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="divide-y divide-border border-y border-border">
           {skillGroups.map((group) => (
             <div
               key={group.title}
-              className="rounded-xl border border-border bg-card p-6 flex flex-col"
+              className="py-7 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 items-start"
             >
-              <h3 className="font-display text-lg font-bold text-foreground">{group.title}</h3>
-              <p className="text-sm text-muted-foreground mt-1.5 mb-6 leading-relaxed">
-                {group.description}
-              </p>
+              <div className="md:col-span-4">
+                <h3 className="font-display text-lg font-semibold text-foreground">
+                  {group.title}
+                </h3>
+                <p className="text-sm text-muted-foreground mt-1">{group.subtitle}</p>
+              </div>
 
-              <ul className="space-y-2.5 mt-auto">
+              <div className="md:col-span-8 flex flex-wrap gap-2.5">
                 {group.items.map(({ name, Icon }) => (
-                  <li
+                  <span
                     key={name}
-                    className="flex items-center gap-3 rounded-md border border-border bg-surface px-3.5 py-2.5 text-sm text-foreground"
+                    className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-3.5 py-2 text-sm text-foreground hover:border-neutral-600 transition-colors"
                   >
-                    <Icon size={16} className="text-muted-foreground shrink-0" />
+                    <Icon size={15} className="text-muted-foreground shrink-0" />
                     <span>{name}</span>
-                  </li>
+                  </span>
                 ))}
-              </ul>
+              </div>
             </div>
           ))}
         </div>
