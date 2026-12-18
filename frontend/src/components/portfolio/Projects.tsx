@@ -81,9 +81,11 @@ export function Projects() {
               </div>
 
               <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center justify-between gap-2 mb-2">
+                <div className="mb-2">
+                  <span className="block font-mono text-[11px] uppercase tracking-wider text-muted-foreground mb-1">
+                    {p.tag}
+                  </span>
                   <h3 className="font-display text-xl font-bold text-foreground">{p.title}</h3>
-                  <span className="font-mono text-[11px] text-muted-foreground">{p.tag}</span>
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mb-5">

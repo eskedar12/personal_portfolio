@@ -37,12 +37,6 @@ export function Hero() {
               <Download size={16} />
               Resume
             </a>
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 rounded-md border border-border px-5 py-2.5 text-sm font-medium text-foreground hover:bg-muted transition-colors"
-            >
-              Get in touch
-            </a>
           </div>
 
           <div className="mt-8 flex items-center gap-3">
